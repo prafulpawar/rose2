@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sand: #F5F1E7;
+  --color-terracotta: #C2714F;
+  --color-mustard: #E8B042;
+  --color-sage: #8E9E82;
+}
+
+body {
+  background-color: var(--color-sand, #F5F1E7);
+  overflow-x: hidden;
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
